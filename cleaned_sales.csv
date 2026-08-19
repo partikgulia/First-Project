@@ -1,0 +1,5 @@
+date,product,category,region,quantity,price,revenue
+2026-01-02,Laptop,Electronics,North,2,50000,100000
+2026-01-03,Mouse,Electronics,North,5,500,2500
+2026-01-04,Keyboard,Electronics,South,3,1200,3600
+2026-01-08,Desk,Furniture,,2,7000,14000
